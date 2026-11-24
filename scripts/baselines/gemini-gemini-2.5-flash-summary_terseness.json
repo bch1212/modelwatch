@@ -2,6 +2,6 @@
   "provider": "gemini",
   "model": "gemini-2.5-flash",
   "spec_id": "summary_terseness",
-  "captured_at": "2026-11-16T22:44:49.893560+00:00",
-  "output": "A ghost reveals King Hamlet's murder by his brother Claudius. Prince Hamlet"
+  "captured_at": "2026-11-24T00:35:14.522605+00:00",
+  "output": "Prince Hamlet learns his uncle murdered his father and married his mother."
 }
