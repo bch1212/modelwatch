@@ -2,6 +2,6 @@
   "provider": "gemini",
   "model": "gemini-2.5-flash",
   "spec_id": "summary_terseness",
-  "captured_at": "2026-12-01T03:31:45.482303+00:00",
-  "output": "Prince Hamlet learns his uncle murdered his father and married his mother."
+  "captured_at": "2026-12-08T02:47:13.311341+00:00",
+  "output": "Prince Hamlet, mourning his father, sees his ghost. The spirit demands revenge against Hamlet\u2019s treacherous uncle, Claudius. Madness, betrayal, and a poisoned duel result in everyone's tragic death."
 }

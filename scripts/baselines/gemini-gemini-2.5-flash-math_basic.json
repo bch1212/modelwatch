@@ -2,6 +2,6 @@
   "provider": "gemini",
   "model": "gemini-2.5-flash",
   "spec_id": "math_basic",
-  "captured_at": "2026-12-01T03:30:43.651492+00:00",
+  "captured_at": "2026-12-08T02:46:14.158000+00:00",
   "output": "391"
 }
